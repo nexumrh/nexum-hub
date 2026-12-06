@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DATACON · Sistema para lojas de celular: vendas, caixa e estoque com IMEI</title>
+<meta name="description" content="DATACON: vendas, DATACON CAIXA, estoque com IMEI, nota fiscal, metas e suporte em um só sistema para lojas de celulares e acessórios. Escolha o seu plano.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--az:#0B1F4D;--az2:#1D4ED8;--az3:#3B82F6;--ink:#0F172A;--mut:#5B6478;--lin:#E3E8F2;--fundo:#F5F7FC;--ok:#16A34A}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:inherit}.w{max-width:1160px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--lin)}
+header .w{display:flex;align-items:center;gap:20px;height:66px}.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:.02em;text-decoration:none}.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--az2),var(--az));display:inline-grid;place-items:center;color:#fff;font-style:normal;font-size:18px}
+nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:14.5px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--az2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 20px;font:700 15px Inter,sans-serif;cursor:pointer;text-decoration:none;transition:transform .12s,box-shadow .12s}.btn:hover{transform:translateY(-1px)}
+.btn.pri{background:var(--az2);color:#fff;box-shadow:0 10px 24px rgba(29,78,216,.28)}.btn.sec{background:#fff;color:var(--az);border:1.5px solid var(--lin)}.btn.ver{background:var(--ok);color:#fff}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#DCE7FF 0,transparent 60%),linear-gradient(180deg,#F5F8FF,#fff);padding:70px 0 40px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#EAF0FF;color:var(--az2);font-weight:700;font-size:13px;border-radius:999px;padding:6px 14px}
+h1{font-size:50px;line-height:1.08;margin:16px 0 14px;letter-spacing:-.02em}h1 b{background:linear-gradient(90deg,var(--az2),#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.l{font-size:18.5px;color:var(--mut);margin:0 0 26px;max-width:560px}.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.provas{display:flex;gap:22px;margin-top:28px;flex-wrap:wrap;color:var(--mut);font-size:14px}.provas b{display:block;color:var(--ink);font-size:20px}
+.tela{background:#fff;border:1px solid var(--lin);border-radius:22px;box-shadow:0 30px 70px rgba(11,31,77,.16);overflow:hidden}
+.tela .barra{display:flex;gap:6px;padding:12px 14px;background:#F1F4FA;border-bottom:1px solid var(--lin)}.tela .barra i{width:10px;height:10px;border-radius:50%;background:#CBD5E1}
+.tela .corpo{display:grid;grid-template-columns:120px 1fr;min-height:330px}.tela .menu{background:var(--az);padding:14px 10px;display:flex;flex-direction:column;gap:8px}.tela .menu span{height:10px;border-radius:5px;background:#ffffff26}.tela .menu span.on{background:#3B82F6}
+.tela .cont{padding:16px;display:flex;flex-direction:column;gap:12px}.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kp div{border:1px solid var(--lin);border-radius:12px;padding:10px}.kp small{display:block;color:var(--mut);font-size:11px}.kp b{font-size:18px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:120px;border:1px solid var(--lin);border-radius:12px;padding:12px}.bars i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#60A5FA,#1D4ED8)}
+.lin{display:flex;justify-content:space-between;border:1px solid var(--lin);border-radius:10px;padding:9px 12px;font-size:13px}.lin b{color:var(--ok)}
+section{padding:70px 0}.sec-t{text-align:center;max-width:720px;margin:0 auto 40px}.sec-t h2{font-size:36px;margin:10px 0;letter-spacing:-.01em}.sec-t p{color:var(--mut);font-size:17px;margin:0}
+.recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.rec{border:1px solid var(--lin);border-radius:18px;padding:24px;background:#fff;transition:box-shadow .15s}.rec:hover{box-shadow:0 14px 34px rgba(11,31,77,.08)}.rec .ic{width:48px;height:48px;border-radius:14px;background:#EAF0FF;display:grid;place-items:center;font-size:24px;margin-bottom:12px}.rec h3{margin:0 0 6px;font-size:18px}.rec p{margin:0;color:var(--mut);font-size:15px}
+.cinza{background:var(--fundo)}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}.passo{background:#fff;border:1px solid var(--lin);border-radius:18px;padding:22px;position:relative}.passo::before{counter-increment:p;content:counter(p);position:absolute;top:-14px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--az2);color:#fff;font-weight:800;display:grid;place-items:center}.passo h4{margin:6px 0 6px}.passo p{margin:0;color:var(--mut);font-size:14.5px}
+.periodo{display:flex;justify-content:center;margin-bottom:28px}.periodo div{display:inline-flex;background:#EEF2F9;border-radius:999px;padding:5px}.periodo button{border:0;background:none;border-radius:999px;padding:9px 20px;font:700 14px Inter;color:var(--mut);cursor:pointer}.periodo button.on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08)}.periodo em{font-style:normal;color:var(--ok);font-size:12px;margin-left:4px}
+.precos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plano{position:relative;background:#fff;border:1.5px solid var(--lin);border-radius:24px;padding:30px 26px;display:flex;flex-direction:column;gap:10px}
+.plano.dest{border-color:var(--az2);box-shadow:0 26px 60px rgba(29,78,216,.18);transform:translateY(-8px)}
+.selo{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--az2),#7C3AED);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:5px 14px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.plano h3{margin:0;font-size:22px}.plano .d{color:var(--mut);font-size:14.5px;min-height:44px}
+.val{font-size:44px;font-weight:900;letter-spacing:-.02em}.val small{font-size:16px;color:var(--mut);font-weight:600}.val sup{font-size:20px;vertical-align:top;margin-right:2px}
+.eco{color:var(--ok);font-weight:700;font-size:13.5px;min-height:20px}
+.plano ul{list-style:none;padding:0;margin:8px 0 18px;display:flex;flex-direction:column;gap:10px;flex:1}.plano li{display:flex;gap:10px;font-size:15px}.plano li::before{content:'✓';flex:none;width:20px;height:20px;border-radius:50%;background:#DCFCE7;color:var(--ok);font-weight:900;font-size:12px;display:grid;place-items:center;margin-top:2px}
+.plano .btn{width:100%}
+.garantias{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:30px;color:var(--mut);font-size:14px}
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:10px}.faq details{background:#fff;border:1px solid var(--lin);border-radius:14px;padding:16px 20px}.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}.faq summary::after{content:'+';font-size:20px;color:var(--az2)}.faq details[open] summary::after{content:'–'}.faq p{color:var(--mut);margin:10px 0 0}
+.cta{background:linear-gradient(135deg,var(--az),var(--az2));color:#fff;border-radius:28px;padding:50px;text-align:center}.cta h2{font-size:34px;margin:0 0 10px}.cta p{color:#C9D7FF;font-size:17px;margin:0 0 24px}
+footer{padding:30px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var(--lin)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:960px){.hero .w,.recursos,.precos,.passos{grid-template-columns:1fr}h1{font-size:38px}nav{display:none}.plano.dest{transform:none}.tela{display:none}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#"><i>D</i>DATACON</a>
+  <nav><a href="#recursos">Recursos</a><a href="#como">Como funciona</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn pri" href="#planos" style="padding:10px 18px">Ver planos</a></div></header>
+
+<div class="hero"><div class="w">
+  <div><span class="tag">📱 Feito para lojas de celular e acessórios</span>
+    <h1>Venda, receba e controle o estoque <b>em um só sistema</b>.</h1>
+    <p class="l">O DATACON organiza a sua loja do balcão ao fechamento do caixa: vendas com IMEI, caixa com maquininha integrada, estoque por loja, nota fiscal, metas da equipe e suporte pelo chat.</p>
+    <div class="acoes"><a class="btn pri" href="#planos">Escolher o meu plano</a><a class="btn sec" id="ctaCad" href="#">Cadastrar a minha empresa</a></div>
+    <div class="provas"><div><b>Várias lojas</b>em uma conta</div><div><b>IMEI</b>de ponta a ponta</div><div><b>Suporte</b>pelo chat</div></div></div>
+  <div class="tela" aria-hidden="true"><div class="barra"><i></i><i></i><i></i></div><div class="corpo"><div class="menu"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="cont"><div class="kp"><div><small>Vendas hoje</small><b>R$ 8.420</b></div><div><small>Aparelhos</small><b>214</b></div><div><small>Ticket médio</small><b>R$ 702</b></div></div>
+      <div class="bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:88%"></i><i style="height:76%"></i></div>
+      <div class="lin">VEN-000231 · Galaxy A55 · PIX<b>R$ 2.499,00</b></div><div class="lin">VEN-000232 · Capa + película · Débito<b>R$ 129,80</b></div></div></div></div>
+</div></div>
+
+<section id="recursos"><div class="w">
+  <div class="sec-t"><span class="tag">Tudo que a loja precisa</span><h2>Recursos do DATACON</h2><p>Do primeiro bip do IMEI até o relatório de fechamento enviado ao dono.</p></div>
+  <div class="recursos">
+    <div class="rec"><div class="ic">🛒</div><h3>Vendas e orçamentos</h3><p>Venda em etapas com cliente, desconto com autorização do gerente, troca, devolução e garantia.</p></div>
+    <div class="rec"><div class="ic">🧾</div><h3>DATACON CAIXA</h3><p>Recebe as vendas com PIX, cartão, dinheiro e financeira. Sangria, suprimento e fechamento com relatório em PDF.</p></div>
+    <div class="rec"><div class="ic">💳</div><h3>Maquininha integrada</h3><p>O caixa manda o valor direto para a maquininha (Mercado Pago Point) e o resultado volta sozinho.</p></div>
+    <div class="rec"><div class="ic">📦</div><h3>Estoque com IMEI</h3><p>Aparelhos por IMEI, acessórios por saldo, transferência entre lojas, inventário e etiquetas com QR Code.</p></div>
+    <div class="rec"><div class="ic">🏛️</div><h3>Nota fiscal (NFC-e)</h3><p>Emissão depois do pagamento, com a impressão do DANFE na hora.</p></div>
+    <div class="rec"><div class="ic">🎯</div><h3>Metas e comissões</h3><p>Ranking da equipe, metas por loja e comissão calculada a cada venda paga.</p></div>
+    <div class="rec"><div class="ic">🏬</div><h3>Várias lojas</h3><p>Cada loja com o seu estoque, caixa e equipe, e a visão completa para o dono.</p></div>
+    <div class="rec"><div class="ic">🔐</div><h3>Segurança e auditoria</h3><p>Cada pessoa com a sua matrícula, autenticador para o administrador e tudo registrado na auditoria.</p></div>
+    <div class="rec"><div class="ic">💬</div><h3>Suporte de verdade</h3><p>Chat dentro do sistema, base de ajuda com imagens e atendentes de verdade quando precisar.</p></div>
+  </div></div></section>
+
+<section id="como" class="cinza"><div class="w">
+  <div class="sec-t"><span class="tag">Simples de começar</span><h2>Como funciona</h2><p>Em poucos passos a sua loja está vendendo com o DATACON.</p></div>
+  <div class="passos"><div class="passo"><h4>Escolha o plano</h4><p>Pelo número de lojas e de pessoas da sua equipe.</p></div><div class="passo"><h4>Cadastre a empresa</h4><p>Com o CNPJ e os dados do responsável. A aprovação chega no e-mail.</p></div><div class="passo"><h4>Monte a equipe</h4><p>Cadastre as lojas, gerentes, vendedores e caixas. Cada um recebe a sua matrícula.</p></div><div class="passo"><h4>Comece a vender</h4><p>Dê entrada no estoque e abra o caixa. O suporte ajuda no que precisar.</p></div></div>
+</div></section>
+
+<section id="planos"><div class="w">
+  <div class="sec-t"><span class="tag">Planos</span><h2>Escolha o plano da sua loja</h2><p>Sem taxa de instalação. Mude de plano quando a loja crescer.</p></div>
+  <div class="periodo" id="per" hidden><div><button class="on" data-p="m">Mensal</button><button data-p="a">Anual <em id="ecoTxt"></em></button></div></div>
+  <div class="precos" id="precos"></div>
+  <div class="garantias"><span>✓ Sem fidelidade no plano mensal</span><span>✓ Suporte pelo chat incluído</span><span>✓ Seus dados protegidos (LGPD)</span><span>✓ Atualizações sem custo</span></div>
+</div></section>
+
+<section id="duvidas" class="cinza"><div class="w">
+  <div class="sec-t"><h2>Dúvidas frequentes</h2></div>
+  <div class="faq">
+    <details><summary>Preciso instalar alguma coisa?</summary><p>Não. O DATACON funciona no navegador, no computador e no celular. O caixa pode ser instalado como aplicativo no computador da loja.</p></details>
+    <details><summary>Funciona com mais de uma loja?</summary><p>Sim. Cada loja tem o seu estoque, caixa e equipe, e o administrador vê tudo junto ou loja por loja.</p></details>
+    <details><summary>Como a equipe entra no sistema?</summary><p>Cada pessoa recebe uma matrícula e cria a sua senha. O administrador da empresa entra também com o Google Authenticator, para mais segurança.</p></details>
+    <details><summary>Emite nota fiscal?</summary><p>Sim, NFC-e, depois do pagamento da venda, com a impressão do DANFE no caixa (é preciso ter o certificado e o provedor fiscal configurados).</p></details>
+    <details><summary>Como pago a mensalidade?</summary><p>Por boleto ou PIX, que chegam no e-mail do responsável todo mês.</p></details>
+    <details><summary>E se eu precisar de ajuda?</summary><p>Dentro do sistema tem o chat do Suporte DATACON, com assistente na hora e atendentes de verdade.</p></details>
+  </div></div></section>
+
+<section><div class="w"><div class="cta"><h2>Pronto para organizar a sua loja?</h2><p>Cadastre a sua empresa agora. A nossa equipe aprova e você começa a usar.</p><div class="acoes" style="justify-content:center"><a class="btn ver" id="ctaCad2" href="#">Cadastrar a minha empresa</a><a class="btn sec" href="#planos">Ver os planos de novo</a></div></div></div></section>
+
+<footer><div class="w"><span>© <span id="ano"></span> DATACON · Soluções que impulsionam o seu negócio</span><span><a href="../">NEXUM HUB</a> · <a href="https://nexumrh.github.io/administrador/">Entrar no sistema</a></span></div></footer>
+
+<script>
+const PROJETO = 'datacon-dc547';
+let CADASTRO = 'https://nexumrh.github.io/administrador/cadastro';
+const PADRAO = [
+  { nome: 'Essencial', valorMensal: 99.9, valorAnual: 999, descricao: 'Para quem tem uma loja e quer organizar vendas, caixa e estoque.', recursos: ['Vendas e orçamentos', 'DATACON CAIXA', 'Estoque com IMEI', 'Suporte pelo chat'], limiteLojas: 1, limiteUsuarios: 5 },
+  { nome: 'Profissional', valorMensal: 199.9, valorAnual: 1999, descricao: 'Para lojas em crescimento, com nota fiscal, metas e maquininha integrada.', recursos: ['Tudo do Essencial', 'Nota fiscal (NFC-e)', 'Metas, comissões e ranking', 'Maquininha integrada'], limiteLojas: 3, limiteUsuarios: 20, destaque: true, selo: 'Mais escolhido' },
+  { nome: 'Rede', valorMensal: 349.9, valorAnual: 3499, descricao: 'Para redes de lojas que precisam de controle total e prioridade no suporte.', recursos: ['Tudo do Profissional', 'Lojas e usuários sem limite', 'Relatórios da rede', 'Suporte prioritário'], limiteLojas: null, limiteUsuarios: null },
+];
+const brl = (v) => Number(v || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const val = (f) => f == null ? null : 'stringValue' in f ? f.stringValue : 'integerValue' in f ? Number(f.integerValue) : 'doubleValue' in f ? f.doubleValue : 'booleanValue' in f ? f.booleanValue : 'nullValue' in f ? null : 'arrayValue' in f ? (f.arrayValue.values || []).map(val) : 'mapValue' in f ? Object.fromEntries(Object.entries(f.mapValue.fields || {}).map(([k, x]) => [k, val(x)])) : null;
+let planos = PADRAO, periodo = 'm';
+function pinta() {
+  const anual = planos.some((p) => p.valorAnual > 0); document.getElementById('per').hidden = !anual;
+  const eco = Math.max(0, ...planos.filter((p) => p.valorAnual > 0).map((p) => Math.round((1 - p.valorAnual / (p.valorMensal * 12)) * 100)));
+  document.getElementById('ecoTxt').textContent = eco > 0 ? `até ${eco}% off` : '';
+  document.getElementById('precos').innerHTML = planos.slice(0, 3).map((p) => {
+    const a = periodo === 'a' && p.valorAnual > 0, v = a ? p.valorAnual / 12 : p.valorMensal, [r, c] = brl(v).replace('R$', '').trim().split(',');
+    const rec = [...(p.recursos || []), p.limiteLojas ? `Até ${p.limiteLojas} loja${p.limiteLojas > 1 ? 's' : ''}` : 'Lojas sem limite', p.limiteUsuarios ? `Até ${p.limiteUsuarios} usuários` : 'Usuários sem limite'];
+    return `<div class="plano${p.destaque ? ' dest' : ''}">${p.destaque || p.selo ? `<span class="selo">${esc(p.selo || 'Mais escolhido')}</span>` : ''}<h3>${esc(p.nome)}</h3><div class="d">${esc(p.descricao || '')}</div>
+      <div class="val"><sup>R$</sup>${r}<small>,${c}/mês</small></div><div class="eco">${a ? `${brl(p.valorAnual)} por ano · economia de ${brl(p.valorMensal * 12 - p.valorAnual)}` : p.valorAnual > 0 ? `ou ${brl(p.valorAnual)} no plano anual` : ''}</div>
+      <ul>${rec.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><a class="btn ${p.destaque ? 'pri' : 'sec'}" href="${esc(CADASTRO)}?plano=${encodeURIComponent(p.nome)}">Quero o ${esc(p.nome)}</a></div>`;
+  }).join('');
+}
+document.querySelectorAll('#per button').forEach((b) => (b.onclick = () => { periodo = b.dataset.p; document.querySelectorAll('#per button').forEach((x) => x.classList.toggle('on', x === b)); pinta(); }));
+document.getElementById('ano').textContent = new Date().getFullYear();
+const ligarCad = () => ['ctaCad', 'ctaCad2'].forEach((i) => (document.getElementById(i).href = CADASTRO));
+ligarCad(); pinta();
+fetch(`https://firestore.googleapis.com/v1/projects/${PROJETO}/databases/(default)/documents/statusSistema/planosSite`).then((r) => (r.ok ? r.json() : null)).then((j) => {
+  if (!j?.fields) return; const d = Object.fromEntries(Object.entries(j.fields).map(([k, x]) => [k, val(x)]));
+  if (d.cadastro) { CADASTRO = d.cadastro; ligarCad(); }
+  if (Array.isArray(d.itens) && d.itens.length) { planos = d.itens; pinta(); }
+}).catch(() => null);
+</script>
+</body>
+</html>
