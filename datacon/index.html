@@ -3,142 +3,294 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DATACON · Sistema para lojas de celular: vendas, caixa e estoque com IMEI</title>
-<meta name="description" content="DATACON: vendas, DATACON CAIXA, estoque com IMEI, nota fiscal, metas e suporte em um só sistema para lojas de celulares e acessórios. Escolha o seu plano.">
+<title>DATACON · Sistema de gestão para o seu negócio: vendas, caixa, estoque e nota fiscal</title>
+<meta name="description" content="DATACON: o sistema de gestão que se adapta ao seu ramo. Lojas de roupas, celulares, farmácias, restaurantes, acessórios e comércio em geral. Vendas, caixa com maquininha, estoque, nota fiscal, metas e suporte.">
+<meta name="theme-color" content="#0B1F4D">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--az:#0B1F4D;--az2:#1D4ED8;--az3:#3B82F6;--ink:#0F172A;--mut:#5B6478;--lin:#E3E8F2;--fundo:#F5F7FC;--ok:#16A34A}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
-a{color:inherit}.w{max-width:1160px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--lin)}
-header .w{display:flex;align-items:center;gap:20px;height:66px}.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:.02em;text-decoration:none}.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--az2),var(--az));display:inline-grid;place-items:center;color:#fff;font-style:normal;font-size:18px}
-nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:14.5px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--az2)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 20px;font:700 15px Inter,sans-serif;cursor:pointer;text-decoration:none;transition:transform .12s,box-shadow .12s}.btn:hover{transform:translateY(-1px)}
-.btn.pri{background:var(--az2);color:#fff;box-shadow:0 10px 24px rgba(29,78,216,.28)}.btn.sec{background:#fff;color:var(--az);border:1.5px solid var(--lin)}.btn.ver{background:var(--ok);color:#fff}
-.hero{background:radial-gradient(1200px 500px at 85% -10%,#DCE7FF 0,transparent 60%),linear-gradient(180deg,#F5F8FF,#fff);padding:70px 0 40px}
-.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.tag{display:inline-flex;gap:8px;align-items:center;background:#EAF0FF;color:var(--az2);font-weight:700;font-size:13px;border-radius:999px;padding:6px 14px}
-h1{font-size:50px;line-height:1.08;margin:16px 0 14px;letter-spacing:-.02em}h1 b{background:linear-gradient(90deg,var(--az2),#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p.l{font-size:18.5px;color:var(--mut);margin:0 0 26px;max-width:560px}.acoes{display:flex;gap:12px;flex-wrap:wrap}
-.provas{display:flex;gap:22px;margin-top:28px;flex-wrap:wrap;color:var(--mut);font-size:14px}.provas b{display:block;color:var(--ink);font-size:20px}
-.tela{background:#fff;border:1px solid var(--lin);border-radius:22px;box-shadow:0 30px 70px rgba(11,31,77,.16);overflow:hidden}
-.tela .barra{display:flex;gap:6px;padding:12px 14px;background:#F1F4FA;border-bottom:1px solid var(--lin)}.tela .barra i{width:10px;height:10px;border-radius:50%;background:#CBD5E1}
-.tela .corpo{display:grid;grid-template-columns:120px 1fr;min-height:330px}.tela .menu{background:var(--az);padding:14px 10px;display:flex;flex-direction:column;gap:8px}.tela .menu span{height:10px;border-radius:5px;background:#ffffff26}.tela .menu span.on{background:#3B82F6}
+:root{--az:#0B1F4D;--az2:#1D4ED8;--az3:#3B82F6;--vi:#6D28D9;--ink:#0F172A;--mut:#5B6478;--lin:#E3E8F2;--fundo:#F5F7FC;--ok:#16A34A}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}.w{max-width:1180px;margin:0 auto;padding:0 22px}svg.i{width:22px;height:22px;flex:none}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--lin)}
+header .w{display:flex;align-items:center;gap:22px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:.02em;text-decoration:none}.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--az2),var(--az));display:inline-grid;place-items:center;color:#fff;font-style:normal;font-size:18px}
+nav{display:flex;gap:24px;margin-left:auto;font-weight:600;font-size:14.5px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--az2)}
+.entrar{font-weight:700;font-size:14.5px;text-decoration:none;color:var(--az)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:13px 22px;font:700 15px Inter,sans-serif;cursor:pointer;text-decoration:none;transition:transform .12s,box-shadow .12s,background .12s}.btn:hover{transform:translateY(-1px)}
+.btn.pri{background:var(--az2);color:#fff;box-shadow:0 10px 24px rgba(29,78,216,.28)}.btn.pri:hover{background:#1A43C2}.btn.sec{background:#fff;color:var(--az);border:1.5px solid var(--lin)}.btn.br{background:#fff;color:var(--az)}.btn.vz{background:#ffffff1a;color:#fff;border:1.5px solid #ffffff40}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#EAF0FF;color:var(--az2);font-weight:700;font-size:13px;border-radius:999px;padding:6px 14px}.tag svg{width:15px;height:15px}
+/* hero */
+.hero{background:radial-gradient(1100px 520px at 88% -12%,#DCE7FF 0,transparent 62%),radial-gradient(700px 400px at -10% 20%,#EFE9FF 0,transparent 60%),linear-gradient(180deg,#F7F9FF,#fff);padding:64px 0 36px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+h1{font-size:54px;line-height:1.06;margin:16px 0 16px;letter-spacing:-.025em}h1 b{background:linear-gradient(90deg,var(--az2),var(--vi));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.l{font-size:18.5px;color:var(--mut);margin:0 0 22px;max-width:570px}.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.ramos-h{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}.ramos-h button{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--lin);background:#fff;border-radius:999px;padding:8px 14px;font:600 13.5px Inter;color:var(--mut);cursor:pointer;transition:all .12s}
+.ramos-h button svg{width:16px;height:16px}.ramos-h button:hover{border-color:#C7D3EE;color:var(--ink)}.ramos-h button.on{background:var(--az);border-color:var(--az);color:#fff}
+.provas{display:flex;gap:26px;margin-top:28px;flex-wrap:wrap;color:var(--mut);font-size:14px}.provas div{display:flex;gap:10px;align-items:center}.provas svg{color:var(--az2)}.provas b{display:block;color:var(--ink);font-size:15px}
+.tela{background:#fff;border:1px solid var(--lin);border-radius:22px;box-shadow:0 34px 80px rgba(11,31,77,.18);overflow:hidden;transition:opacity .2s}
+.tela .barra{display:flex;gap:6px;padding:12px 14px;background:#F1F4FA;border-bottom:1px solid var(--lin);align-items:center}.tela .barra i{width:10px;height:10px;border-radius:50%;background:#CBD5E1}.tela .barra span{margin-left:10px;font-size:12px;color:var(--mut);font-weight:600}
+.tela .corpo{display:grid;grid-template-columns:132px 1fr;min-height:350px}.tela .menu{background:var(--az);padding:16px 10px;display:flex;flex-direction:column;gap:6px}
+.tela .menu em{font-style:normal;font-size:11.5px;color:#9FB2DA;padding:6px 8px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tela .menu em.on{background:#1D4ED8;color:#fff}
 .tela .cont{padding:16px;display:flex;flex-direction:column;gap:12px}.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kp div{border:1px solid var(--lin);border-radius:12px;padding:10px}.kp small{display:block;color:var(--mut);font-size:11px}.kp b{font-size:18px}
-.bars{display:flex;align-items:flex-end;gap:8px;height:120px;border:1px solid var(--lin);border-radius:12px;padding:12px}.bars i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#60A5FA,#1D4ED8)}
-.lin{display:flex;justify-content:space-between;border:1px solid var(--lin);border-radius:10px;padding:9px 12px;font-size:13px}.lin b{color:var(--ok)}
-section{padding:70px 0}.sec-t{text-align:center;max-width:720px;margin:0 auto 40px}.sec-t h2{font-size:36px;margin:10px 0;letter-spacing:-.01em}.sec-t p{color:var(--mut);font-size:17px;margin:0}
-.recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.rec{border:1px solid var(--lin);border-radius:18px;padding:24px;background:#fff;transition:box-shadow .15s}.rec:hover{box-shadow:0 14px 34px rgba(11,31,77,.08)}.rec .ic{width:48px;height:48px;border-radius:14px;background:#EAF0FF;display:grid;place-items:center;font-size:24px;margin-bottom:12px}.rec h3{margin:0 0 6px;font-size:18px}.rec p{margin:0;color:var(--mut);font-size:15px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:110px;border:1px solid var(--lin);border-radius:12px;padding:12px}.bars i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#60A5FA,#1D4ED8)}
+.lin{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--lin);border-radius:10px;padding:9px 12px;font-size:12.5px}.lin b{color:var(--ok);white-space:nowrap}
+/* faixa */
+.faixa{border-top:1px solid var(--lin);border-bottom:1px solid var(--lin);background:#fff}.faixa .w{display:flex;justify-content:center;gap:14px 34px;flex-wrap:wrap;padding:20px 22px;color:var(--mut);font-weight:600;font-size:14px}.faixa span{display:inline-flex;gap:8px;align-items:center}.faixa svg{width:18px;height:18px;color:var(--az2)}
+section{padding:76px 0}.sec-t{text-align:center;max-width:740px;margin:0 auto 42px}.sec-t h2{font-size:38px;margin:12px 0 10px;letter-spacing:-.015em;line-height:1.15}.sec-t p{color:var(--mut);font-size:17px;margin:0}
 .cinza{background:var(--fundo)}
-.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}.passo{background:#fff;border:1px solid var(--lin);border-radius:18px;padding:22px;position:relative}.passo::before{counter-increment:p;content:counter(p);position:absolute;top:-14px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--az2);color:#fff;font-weight:800;display:grid;place-items:center}.passo h4{margin:6px 0 6px}.passo p{margin:0;color:var(--mut);font-size:14.5px}
-.periodo{display:flex;justify-content:center;margin-bottom:28px}.periodo div{display:inline-flex;background:#EEF2F9;border-radius:999px;padding:5px}.periodo button{border:0;background:none;border-radius:999px;padding:9px 20px;font:700 14px Inter;color:var(--mut);cursor:pointer}.periodo button.on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08)}.periodo em{font-style:normal;color:var(--ok);font-size:12px;margin-left:4px}
+/* ramos */
+.ramos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ramo{position:relative;border:1.5px solid var(--lin);border-radius:20px;padding:24px;background:#fff;display:flex;flex-direction:column;gap:10px;transition:box-shadow .15s,border-color .15s}.ramo:hover{box-shadow:0 18px 40px rgba(11,31,77,.09);border-color:#C7D3EE}
+.ramo .ic{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;color:#fff}.ramo h3{margin:4px 0 0;font-size:19px}.ramo p{margin:0;color:var(--mut);font-size:14.5px}
+.ramo ul{list-style:none;padding:0;margin:6px 0 10px;display:flex;flex-direction:column;gap:7px;flex:1}.ramo li{display:flex;gap:9px;font-size:14.5px}.ramo li svg{width:18px;height:18px;color:var(--ok);margin-top:2px}
+.ramo a{font-weight:700;color:var(--az2);text-decoration:none;font-size:14.5px;display:inline-flex;gap:6px;align-items:center}.ramo a svg{width:16px;height:16px}
+/* recursos */
+.recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.rec{border:1px solid var(--lin);border-radius:18px;padding:24px;background:#fff;transition:box-shadow .15s}.rec:hover{box-shadow:0 14px 34px rgba(11,31,77,.08)}
+.rec .ic{width:48px;height:48px;border-radius:14px;background:#EAF0FF;color:var(--az2);display:grid;place-items:center;margin-bottom:14px}.rec h3{margin:0 0 6px;font-size:18px}.rec p{margin:0;color:var(--mut);font-size:15px}
+/* destaque */
+.dest2{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.dest2 h2{font-size:36px;margin:12px 0;line-height:1.15;letter-spacing:-.015em}.dest2 p{color:var(--mut);font-size:17px}
+.chk{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}.chk li{display:flex;gap:12px;font-size:15.5px}.chk li svg{width:22px;height:22px;color:var(--az2);flex:none;margin-top:1px}
+.fluxo{background:linear-gradient(160deg,var(--az),#14307A);border-radius:24px;padding:28px;color:#fff;display:grid;gap:12px;box-shadow:0 30px 70px rgba(11,31,77,.25)}
+.fluxo .p{display:flex;gap:14px;align-items:center;background:#ffffff12;border:1px solid #ffffff1f;border-radius:14px;padding:14px 16px}.fluxo .p b{display:block}.fluxo .p small{color:#B8C7EA}
+.fluxo .n{width:34px;height:34px;border-radius:10px;background:#3B82F6;display:grid;place-items:center;font-weight:800;flex:none}
+/* comparativo */
+.comp{max-width:900px;margin:0 auto;border:1px solid var(--lin);border-radius:20px;overflow:hidden;background:#fff}.comp table{width:100%;border-collapse:collapse;font-size:15px}
+.comp th,.comp td{padding:14px 18px;border-bottom:1px solid var(--lin);text-align:left}.comp th{background:#F7F9FD;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}.comp td:nth-child(2),.comp td:nth-child(3),.comp th:nth-child(2),.comp th:nth-child(3){text-align:center;width:160px}
+.comp .s{color:var(--ok)}.comp .n{color:#CBD5E1}.comp tr:last-child td{border-bottom:0}
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}.passo{background:#fff;border:1px solid var(--lin);border-radius:18px;padding:26px 22px 22px;position:relative}.passo::before{counter-increment:p;content:counter(p);position:absolute;top:-15px;left:20px;width:32px;height:32px;border-radius:50%;background:var(--az2);color:#fff;font-weight:800;display:grid;place-items:center;box-shadow:0 6px 14px rgba(29,78,216,.35)}
+.passo h4{margin:6px 0 6px;font-size:17px}.passo p{margin:0;color:var(--mut);font-size:14.5px}
+/* segurança */
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.seg div{border:1px solid var(--lin);border-radius:16px;padding:20px;background:#fff}.seg svg{color:var(--az2);margin-bottom:10px}.seg b{display:block;margin-bottom:4px}.seg p{margin:0;color:var(--mut);font-size:14px}
+/* planos */
+.periodo{display:flex;justify-content:center;margin-bottom:30px}.periodo div{display:inline-flex;background:#EEF2F9;border-radius:999px;padding:5px}.periodo button{border:0;background:none;border-radius:999px;padding:9px 20px;font:700 14px Inter;color:var(--mut);cursor:pointer}.periodo button.on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08)}.periodo em{font-style:normal;color:var(--ok);margin-left:6px;font-size:12.5px}
 .precos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
 .plano{position:relative;background:#fff;border:1.5px solid var(--lin);border-radius:24px;padding:30px 26px;display:flex;flex-direction:column;gap:10px}
 .plano.dest{border-color:var(--az2);box-shadow:0 26px 60px rgba(29,78,216,.18);transform:translateY(-8px)}
-.selo{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--az2),#7C3AED);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:5px 14px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.selo{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--az2),var(--vi));color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:5px 14px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
 .plano h3{margin:0;font-size:22px}.plano .d{color:var(--mut);font-size:14.5px;min-height:44px}
 .val{font-size:44px;font-weight:900;letter-spacing:-.02em}.val small{font-size:16px;color:var(--mut);font-weight:600}.val sup{font-size:20px;vertical-align:top;margin-right:2px}
 .eco{color:var(--ok);font-weight:700;font-size:13.5px;min-height:20px}
-.plano ul{list-style:none;padding:0;margin:8px 0 18px;display:flex;flex-direction:column;gap:10px;flex:1}.plano li{display:flex;gap:10px;font-size:15px}.plano li::before{content:'✓';flex:none;width:20px;height:20px;border-radius:50%;background:#DCFCE7;color:var(--ok);font-weight:900;font-size:12px;display:grid;place-items:center;margin-top:2px}
+.plano ul{list-style:none;padding:0;margin:8px 0 18px;display:flex;flex-direction:column;gap:10px;flex:1}.plano li{display:flex;gap:10px;font-size:15px}.plano li svg{width:20px;height:20px;color:var(--ok);flex:none;margin-top:2px}
 .plano .btn{width:100%}
-.garantias{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:30px;color:var(--mut);font-size:14px}
-.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:10px}.faq details{background:#fff;border:1px solid var(--lin);border-radius:14px;padding:16px 20px}.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}.faq summary::after{content:'+';font-size:20px;color:var(--az2)}.faq details[open] summary::after{content:'–'}.faq p{color:var(--mut);margin:10px 0 0}
-.cta{background:linear-gradient(135deg,var(--az),var(--az2));color:#fff;border-radius:28px;padding:50px;text-align:center}.cta h2{font-size:34px;margin:0 0 10px}.cta p{color:#C9D7FF;font-size:17px;margin:0 0 24px}
-footer{padding:30px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var(--lin)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-@media(max-width:960px){.hero .w,.recursos,.precos,.passos{grid-template-columns:1fr}h1{font-size:38px}nav{display:none}.plano.dest{transform:none}.tela{display:none}}
+.garantias{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:32px;color:var(--mut);font-size:14px}.garantias span{display:inline-flex;gap:8px;align-items:center}.garantias svg{width:18px;height:18px;color:var(--ok)}
+.ramo-plano{display:flex;justify-content:center;gap:10px;align-items:center;margin:-10px 0 26px;color:var(--mut);font-size:14.5px;flex-wrap:wrap}.ramo-plano select{font:600 14.5px Inter;border:1.5px solid var(--lin);border-radius:10px;padding:8px 12px;background:#fff;color:var(--ink)}
+/* faq */
+.faq{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:10px}.faq details{background:#fff;border:1px solid var(--lin);border-radius:14px;padding:16px 20px}.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:'+';font-size:22px;line-height:1;color:var(--az2)}.faq details[open] summary::after{content:'–'}.faq p{color:var(--mut);margin:10px 0 0}
+.cta{background:linear-gradient(135deg,var(--az),var(--az2) 70%,var(--vi));color:#fff;border-radius:28px;padding:56px 40px;text-align:center;position:relative;overflow:hidden}.cta h2{font-size:36px;margin:0 0 10px;letter-spacing:-.015em}.cta p{color:#D3DEFF;font-size:17px;margin:0 0 26px}
+footer{padding:34px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var(--lin)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}footer nav{display:flex;margin:0;gap:18px;font-size:13.5px}
+@media(max-width:980px){.hero .w,.recursos,.precos,.passos,.ramos,.dest2,.seg{grid-template-columns:1fr}h1{font-size:40px}nav.top{display:none}.plano.dest{transform:none}.tela{display:none}.sec-t h2,.dest2 h2{font-size:30px}.comp td:nth-child(2),.comp td:nth-child(3),.comp th:nth-child(2),.comp th:nth-child(3){width:90px}}
+@media(min-width:981px) and (max-width:1100px){.ramos,.recursos{grid-template-columns:repeat(2,1fr)}.seg{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
 <header><div class="w"><a class="logo" href="#"><i>D</i>DATACON</a>
-  <nav><a href="#recursos">Recursos</a><a href="#como">Como funciona</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></nav>
+  <nav class="top"><a href="#ramos">Ramos</a><a href="#recursos">Recursos</a><a href="#como">Como funciona</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="entrar" href="https://nexumrh.github.io/administrador/">Entrar</a>
   <a class="btn pri" href="#planos" style="padding:10px 18px">Ver planos</a></div></header>
 
-<div class="hero"><div class="w">
-  <div><span class="tag">📱 Feito para lojas de celular e acessórios</span>
-    <h1>Venda, receba e controle o estoque <b>em um só sistema</b>.</h1>
-    <p class="l">O DATACON organiza a sua loja do balcão ao fechamento do caixa: vendas com IMEI, caixa com maquininha integrada, estoque por loja, nota fiscal, metas da equipe e suporte pelo chat.</p>
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag" data-ic="loja"></span>
+    <h1>O sistema de gestão que <b>se adapta ao seu negócio</b>.</h1>
+    <p class="l" id="heroTxt">Vendas, caixa com maquininha, estoque, nota fiscal, metas da equipe e suporte pelo chat. Você escolhe o seu ramo e o DATACON já vem configurado do jeito da sua loja.</p>
+    <div class="ramos-h" id="ramosHero"></div>
     <div class="acoes"><a class="btn pri" href="#planos">Escolher o meu plano</a><a class="btn sec" id="ctaCad" href="#">Cadastrar a minha empresa</a></div>
-    <div class="provas"><div><b>Várias lojas</b>em uma conta</div><div><b>IMEI</b>de ponta a ponta</div><div><b>Suporte</b>pelo chat</div></div></div>
-  <div class="tela" aria-hidden="true"><div class="barra"><i></i><i></i><i></i></div><div class="corpo"><div class="menu"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
-    <div class="cont"><div class="kp"><div><small>Vendas hoje</small><b>R$ 8.420</b></div><div><small>Aparelhos</small><b>214</b></div><div><small>Ticket médio</small><b>R$ 702</b></div></div>
-      <div class="bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:88%"></i><i style="height:76%"></i></div>
-      <div class="lin">VEN-000231 · Galaxy A55 · PIX<b>R$ 2.499,00</b></div><div class="lin">VEN-000232 · Capa + película · Débito<b>R$ 129,80</b></div></div></div></div>
-</div></div>
+    <div class="provas"><div><span data-ic="loja"></span><span><b>Várias lojas</b>em uma conta</span></div><div><span data-ic="escudo"></span><span><b>Dados protegidos</b>LGPD e auditoria</span></div><div><span data-ic="chat"></span><span><b>Suporte humano</b>pelo chat</span></div></div>
+  </div>
+  <div class="tela" id="tela"></div>
+</div></section>
 
-<section id="recursos"><div class="w">
-  <div class="sec-t"><span class="tag">Tudo que a loja precisa</span><h2>Recursos do DATACON</h2><p>Do primeiro bip do IMEI até o relatório de fechamento enviado ao dono.</p></div>
-  <div class="recursos">
-    <div class="rec"><div class="ic">🛒</div><h3>Vendas e orçamentos</h3><p>Venda em etapas com cliente, desconto com autorização do gerente, troca, devolução e garantia.</p></div>
-    <div class="rec"><div class="ic">🧾</div><h3>DATACON CAIXA</h3><p>Recebe as vendas com PIX, cartão, dinheiro e financeira. Sangria, suprimento e fechamento com relatório em PDF.</p></div>
-    <div class="rec"><div class="ic">💳</div><h3>Maquininha integrada</h3><p>O caixa manda o valor direto para a maquininha (Mercado Pago Point) e o resultado volta sozinho.</p></div>
-    <div class="rec"><div class="ic">📦</div><h3>Estoque com IMEI</h3><p>Aparelhos por IMEI, acessórios por saldo, transferência entre lojas, inventário e etiquetas com QR Code.</p></div>
-    <div class="rec"><div class="ic">🏛️</div><h3>Nota fiscal (NFC-e)</h3><p>Emissão depois do pagamento, com a impressão do DANFE na hora.</p></div>
-    <div class="rec"><div class="ic">🎯</div><h3>Metas e comissões</h3><p>Ranking da equipe, metas por loja e comissão calculada a cada venda paga.</p></div>
-    <div class="rec"><div class="ic">🏬</div><h3>Várias lojas</h3><p>Cada loja com o seu estoque, caixa e equipe, e a visão completa para o dono.</p></div>
-    <div class="rec"><div class="ic">🔐</div><h3>Segurança e auditoria</h3><p>Cada pessoa com a sua matrícula, autenticador para o administrador e tudo registrado na auditoria.</p></div>
-    <div class="rec"><div class="ic">💬</div><h3>Suporte de verdade</h3><p>Chat dentro do sistema, base de ajuda com imagens e atendentes de verdade quando precisar.</p></div>
-  </div></div></section>
+<div class="faixa"><div class="w" id="faixa"></div></div>
 
-<section id="como" class="cinza"><div class="w">
-  <div class="sec-t"><span class="tag">Simples de começar</span><h2>Como funciona</h2><p>Em poucos passos a sua loja está vendendo com o DATACON.</p></div>
-  <div class="passos"><div class="passo"><h4>Escolha o plano</h4><p>Pelo número de lojas e de pessoas da sua equipe.</p></div><div class="passo"><h4>Cadastre a empresa</h4><p>Com o CNPJ e os dados do responsável. A aprovação chega no e-mail.</p></div><div class="passo"><h4>Monte a equipe</h4><p>Cadastre as lojas, gerentes, vendedores e caixas. Cada um recebe a sua matrícula.</p></div><div class="passo"><h4>Comece a vender</h4><p>Dê entrada no estoque e abra o caixa. O suporte ajuda no que precisar.</p></div></div>
+<section id="ramos"><div class="w">
+  <div class="sec-t"><span class="tag" data-ic="camadas">Um sistema, vários negócios</span><h2>Feito para o seu ramo</h2><p>Na hora do cadastro você escolhe o ramo da empresa. Os campos dos produtos, as telas de venda, o estoque e os relatórios já vêm prontos para o seu tipo de negócio.</p></div>
+  <div class="ramos" id="ramosGrid"></div>
+</div></section>
+
+<section id="recursos" class="cinza"><div class="w">
+  <div class="sec-t"><span class="tag" data-ic="grade">Recursos</span><h2>Tudo o que a sua empresa precisa, num lugar só</h2><p>Do balcão ao fechamento do caixa, sem planilha, sem caderno e sem sistema remendado.</p></div>
+  <div class="recursos" id="recGrid"></div>
+</div></section>
+
+<section><div class="w dest2">
+  <div><span class="tag" data-ic="cartao">Caixa integrado</span><h2>Do pedido ao recibo, sem digitar nada duas vezes</h2>
+    <p>O vendedor registra a venda e ela cai na fila do DATACON CAIXA. O operador cobra na maquininha, dá a baixa e a nota fiscal sai na hora.</p>
+    <ul class="chk"><li data-ic2="ok">PIX, crédito, débito, dinheiro e financeira, tudo no mesmo fechamento</li><li data-ic2="ok">Maquininha conectada: o valor vai sozinho e o resultado volta sozinho</li><li data-ic2="ok">Sangria, suprimento e fechamento de caixa com relatório em PDF</li><li data-ic2="ok">Desconto acima do limite só com a autorização do gerente</li></ul></div>
+  <div class="fluxo"><div class="p"><span class="n">1</span><span><b>Venda registrada</b><small>Vendedor escolhe os itens e o cliente</small></span></div><div class="p"><span class="n">2</span><span><b>Fila do caixa</b><small>A venda aparece para o operador cobrar</small></span></div><div class="p"><span class="n">3</span><span><b>Pagamento aprovado</b><small>Maquininha, PIX ou dinheiro</small></span></div><div class="p"><span class="n">4</span><span><b>Nota fiscal e estoque</b><small>NFC-e emitida e estoque baixado na hora</small></span></div></div>
+</div></section>
+
+<section class="cinza"><div class="w">
+  <div class="sec-t"><span class="tag" data-ic="grafico">Por que trocar</span><h2>Planilha e caderno não fazem isso</h2><p>Compare o dia a dia da sua empresa com e sem um sistema de verdade.</p></div>
+  <div class="comp"><table><tr><th>No dia a dia</th><th>Planilha ou caderno</th><th>DATACON</th></tr><tbody id="compT"></tbody></table></div>
+</div></section>
+
+<section id="como"><div class="w">
+  <div class="sec-t"><span class="tag" data-ic="relogio">Como funciona</span><h2>Comece a usar em poucos passos</h2><p>Sem instalação: funciona no navegador do computador, do tablet e do celular.</p></div>
+  <div class="passos"><div class="passo"><h4>Escolha o plano</h4><p>Pelo número de lojas e de pessoas da sua equipe.</p></div><div class="passo"><h4>Cadastre a empresa e o ramo</h4><p>Com o CNPJ, os dados de contato e o tipo do seu negócio.</p></div><div class="passo"><h4>Receba a aprovação</h4><p>Nossa equipe confere o cadastro e libera o acesso por e-mail.</p></div><div class="passo"><h4>Comece a vender</h4><p>Cadastre lojas, equipe e produtos. O sistema já está no jeito do seu ramo.</p></div></div>
+</div></section>
+
+<section class="cinza"><div class="w">
+  <div class="sec-t"><span class="tag" data-ic="escudo">Segurança</span><h2>Os dados da sua empresa são só seus</h2><p>Cada empresa tem um ambiente isolado. Nem a nossa equipe vê os dados das suas vendas e dos seus clientes sem a sua autorização.</p></div>
+  <div class="seg"><div><span data-ic="cadeado"></span><b>Ambiente isolado</b><p>Os dados de cada empresa ficam separados e protegidos por regras de acesso.</p></div><div><span data-ic="pessoa"></span><b>Permissões por perfil</b><p>Administrador, gerente, vendedor, caixa e financeiro veem só o que precisam.</p></div><div><span data-ic="lista"></span><b>Auditoria</b><p>Cada ação fica registrada: quem fez, o quê e quando. Ninguém apaga o histórico.</p></div><div><span data-ic="nuvem"></span><b>Backup diário</b><p>Cópias automáticas e dados de clientes criptografados, em conformidade com a LGPD.</p></div></div>
 </div></section>
 
 <section id="planos"><div class="w">
-  <div class="sec-t"><span class="tag">Planos</span><h2>Escolha o plano da sua loja</h2><p>Sem taxa de instalação. Mude de plano quando a loja crescer.</p></div>
-  <div class="periodo" id="per" hidden><div><button class="on" data-p="m">Mensal</button><button data-p="a">Anual <em id="ecoTxt"></em></button></div></div>
+  <div class="sec-t"><span class="tag" data-ic="estrela">Planos</span><h2>Escolha o plano da sua empresa</h2><p>Sem taxa de instalação. Mude de plano quando o negócio crescer.</p></div>
+  <div class="ramo-plano">Meu ramo: <select id="ramoSel"></select></div>
+  <div class="periodo" id="per" hidden><div><button class="on" data-p="m">Mensal</button><button data-p="a">Anual<em id="ecoTxt"></em></button></div></div>
   <div class="precos" id="precos"></div>
-  <div class="garantias"><span>✓ Sem fidelidade no plano mensal</span><span>✓ Suporte pelo chat incluído</span><span>✓ Seus dados protegidos (LGPD)</span><span>✓ Atualizações sem custo</span></div>
+  <div class="garantias"><span data-ic2="ok">Sem fidelidade no plano mensal</span><span data-ic2="ok">Suporte pelo chat incluído</span><span data-ic2="ok">Dados protegidos (LGPD)</span><span data-ic2="ok">Atualizações sem custo</span></div>
 </div></section>
 
 <section id="duvidas" class="cinza"><div class="w">
-  <div class="sec-t"><h2>Dúvidas frequentes</h2></div>
-  <div class="faq">
-    <details><summary>Preciso instalar alguma coisa?</summary><p>Não. O DATACON funciona no navegador, no computador e no celular. O caixa pode ser instalado como aplicativo no computador da loja.</p></details>
-    <details><summary>Funciona com mais de uma loja?</summary><p>Sim. Cada loja tem o seu estoque, caixa e equipe, e o administrador vê tudo junto ou loja por loja.</p></details>
-    <details><summary>Como a equipe entra no sistema?</summary><p>Cada pessoa recebe uma matrícula e cria a sua senha. O administrador da empresa entra também com o Google Authenticator, para mais segurança.</p></details>
-    <details><summary>Emite nota fiscal?</summary><p>Sim, NFC-e, depois do pagamento da venda, com a impressão do DANFE no caixa (é preciso ter o certificado e o provedor fiscal configurados).</p></details>
-    <details><summary>Como pago a mensalidade?</summary><p>Por boleto ou PIX, que chegam no e-mail do responsável todo mês.</p></details>
-    <details><summary>E se eu precisar de ajuda?</summary><p>Dentro do sistema tem o chat do Suporte DATACON, com assistente na hora e atendentes de verdade.</p></details>
-  </div></div></section>
+  <div class="sec-t"><span class="tag" data-ic="chat">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+  <div class="faq" id="faq"></div>
+</div></section>
 
-<section><div class="w"><div class="cta"><h2>Pronto para organizar a sua loja?</h2><p>Cadastre a sua empresa agora. A nossa equipe aprova e você começa a usar.</p><div class="acoes" style="justify-content:center"><a class="btn ver" id="ctaCad2" href="#">Cadastrar a minha empresa</a><a class="btn sec" href="#planos">Ver os planos de novo</a></div></div></div></section>
+<section><div class="w"><div class="cta"><h2>Pronto para organizar a sua empresa?</h2><p>Cadastre a sua empresa agora. A nossa equipe aprova e você começa a usar no mesmo dia.</p><div class="acoes" style="justify-content:center"><a class="btn br" id="ctaCad2" href="#">Cadastrar a minha empresa</a><a class="btn vz" href="#planos">Ver planos</a></div></div></div></section>
 
-<footer><div class="w"><span>© <span id="ano"></span> DATACON · Soluções que impulsionam o seu negócio</span><span><a href="../">NEXUM HUB</a> · <a href="https://nexumrh.github.io/administrador/">Entrar no sistema</a></span></div></footer>
+<footer><div class="w"><span>© <span id="ano"></span> DATACON · Sistema de gestão para o seu negócio</span><nav><a href="#ramos">Ramos</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a><a href="https://nexumrh.github.io/administrador/">Entrar no sistema</a></nav></div></footer>
 
 <script>
 const PROJETO = 'datacon-dc547';
 let CADASTRO = 'https://nexumrh.github.io/administrador/cadastro';
-const PADRAO = [
-  { nome: 'Essencial', valorMensal: 99.9, valorAnual: 999, descricao: 'Para quem tem uma loja e quer organizar vendas, caixa e estoque.', recursos: ['Vendas e orçamentos', 'DATACON CAIXA', 'Estoque com IMEI', 'Suporte pelo chat'], limiteLojas: 1, limiteUsuarios: 5 },
-  { nome: 'Profissional', valorMensal: 199.9, valorAnual: 1999, descricao: 'Para lojas em crescimento, com nota fiscal, metas e maquininha integrada.', recursos: ['Tudo do Essencial', 'Nota fiscal (NFC-e)', 'Metas, comissões e ranking', 'Maquininha integrada'], limiteLojas: 3, limiteUsuarios: 20, destaque: true, selo: 'Mais escolhido' },
-  { nome: 'Rede', valorMensal: 349.9, valorAnual: 3499, descricao: 'Para redes de lojas que precisam de controle total e prioridade no suporte.', recursos: ['Tudo do Profissional', 'Lojas e usuários sem limite', 'Relatórios da rede', 'Suporte prioritário'], limiteLojas: null, limiteUsuarios: null },
+const P = (d) => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const IC = {
+  loja: P('<path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-6h6v6"/>'),
+  escudo: P('<path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>'),
+  chat: P('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'),
+  camadas: P('<path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>'),
+  grade: P('<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'),
+  cartao: P('<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/>'),
+  grafico: P('<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/>'),
+  relogio: P('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+  cadeado: P('<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>'),
+  pessoa: P('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'),
+  lista: P('<path d="M9 6h12M9 12h12M9 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>'),
+  nuvem: P('<path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.7 1.5A4 4 0 0 0 6.5 19z"/>'),
+  estrela: P('<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'),
+  ok: P('<path d="M20 6 9 17l-5-5"/>'),
+  seta: P('<path d="M5 12h14M13 6l6 6-6 6"/>'),
+  x: P('<path d="M18 6 6 18M6 6l12 12"/>'),
+  carrinho: P('<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.2a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.5L22 8H6"/>'),
+  caixa: P('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M7 7V4h10v3"/><path d="M3 12h18"/><path d="M10 15h4"/>'),
+  pacote: P('<path d="m21 8-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/>'),
+  nota: P('<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/>'),
+  alvo: P('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>'),
+  predio: P('<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/><path d="M10 21v-3h4v3"/>'),
+  celular: P('<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/>'),
+  roupa: P('<path d="M8 3 4 6l2 4 2-1v12h8V9l2 1 2-4-4-3"/><path d="M8 3a4 4 0 0 0 8 0"/>'),
+  prato: P('<path d="M3 11h18"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 4v2"/><path d="M8 20h8"/>'),
+  cruz: P('<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/>'),
+  presente: P('<rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 12h18M12 8v13"/><path d="M12 8c-2-4-6-4-6-1s6 1 6 1zm0 0c2-4 6-4 6-1s-6 1-6 1z"/>'),
+  sacola: P('<path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'),
+  movel: P('<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>'),
+  ia: P('<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 10h4v4h-4z"/>'),
+};
+const RAMOS = [
+  { id: 'CELULARES', nome: 'Celulares e eletrônicos', ic: 'celular', cor: '#1D4ED8', txt: 'Lojas de celulares, assistências e eletrônicos.', itens: ['Estoque por IMEI e número de série', 'Garantia, troca e devolução', 'Capas, películas e acessórios por saldo', 'Ordem de serviço da assistência'],
+    menu: ['Vendas', 'Aparelhos (IMEI)', 'Acessórios', 'Garantias', 'Caixa', 'Metas'], kp: [['Vendas hoje', 'R$ 8.420'], ['Aparelhos', '214'], ['Ticket médio', 'R$ 702']], lin: [['Galaxy A55 · PIX', 'R$ 2.499,00'], ['Capa + película · Débito', 'R$ 129,80']] },
+  { id: 'ROUPAS', nome: 'Roupas e calçados', ic: 'roupa', cor: '#DB2777', txt: 'Moda, calçados, boutiques e lojas de departamento.', itens: ['Grade de tamanho e cor em cada produto', 'Estoque por variação (P, M, G · cores)', 'Troca com vale-compra', 'Coleções e etiquetas com código de barras'],
+    menu: ['Vendas', 'Produtos e grade', 'Trocas', 'Caixa', 'Coleções', 'Metas'], kp: [['Vendas hoje', 'R$ 5.310'], ['Peças vendidas', '96'], ['Ticket médio', 'R$ 184']], lin: [['Vestido midi · M · Azul', 'R$ 189,90'], ['Tênis casual · 39 · Preto', 'R$ 249,90']] },
+  { id: 'RESTAURANTE', nome: 'Restaurantes e lanchonetes', ic: 'prato', cor: '#EA580C', txt: 'Restaurantes, bares, lanchonetes, pizzarias e cafés.', itens: ['Mesas e comandas no celular do garçom', 'Pedido direto na tela da cozinha', 'Delivery com taxa de entrega', 'Cardápio com adicionais e observações'],
+    menu: ['Mesas', 'Comandas', 'Cozinha', 'Delivery', 'Cardápio', 'Caixa'], kp: [['Mesas abertas', '12'], ['Pedidos hoje', '148'], ['Ticket médio', 'R$ 62']], lin: [['Mesa 7 · 2 pratos + bebidas', 'R$ 136,00'], ['Delivery · Pizza G', 'R$ 72,00']] },
+  { id: 'FARMACIA', nome: 'Farmácias e drogarias', ic: 'cruz', cor: '#059669', txt: 'Farmácias, drogarias e perfumarias.', itens: ['Lote e validade em cada entrada', 'Alerta de produtos perto de vencer', 'Receita para medicamento controlado', 'Venda pelo código de barras'],
+    menu: ['Vendas', 'Produtos', 'Lotes e validade', 'Receitas', 'Caixa', 'Compras'], kp: [['Vendas hoje', 'R$ 6.980'], ['Itens vendidos', '412'], ['Vencem em 30 dias', '18']], lin: [['Dipirona 1 g · lote 24A1', 'R$ 12,90'], ['Protetor solar FPS 50', 'R$ 64,90']] },
+  { id: 'ACESSORIOS', nome: 'Acessórios e presentes', ic: 'presente', cor: '#7C3AED', txt: 'Bijuterias, óculos, bolsas, presentes e papelarias.', itens: ['Catálogo por categoria e código de barras', 'Estoque por loja com transferência', 'Etiquetas com preço e QR Code', 'Inventário pelo celular'],
+    menu: ['Vendas', 'Produtos', 'Categorias', 'Caixa', 'Inventário', 'Metas'], kp: [['Vendas hoje', 'R$ 3.140'], ['Produtos', '1.820'], ['Ticket médio', 'R$ 58']], lin: [['Brinco folheado · Dourado', 'R$ 39,90'], ['Óculos de sol · Preto', 'R$ 129,00']] },
+  { id: 'GERAL', nome: 'Comércio em geral', ic: 'sacola', cor: '#0891B2', txt: 'Mercados, conveniências, materiais, pet shops e lojistas em geral.', itens: ['Venda por unidade, quilo, litro ou caixa', 'Leitura do código de barras na venda', 'Compras e entrada de notas de fornecedor', 'Estoque mínimo com aviso de reposição'],
+    menu: ['Vendas', 'Produtos', 'Compras', 'Estoque', 'Caixa', 'Financeiro'], kp: [['Vendas hoje', 'R$ 12.640'], ['Itens vendidos', '1.034'], ['Ticket médio', 'R$ 41']], lin: [['Arroz 5 kg · 2 un', 'R$ 51,80'], ['Ração 1,5 kg · kg', 'R$ 23,70']] },
 ];
+const RECURSOS = [
+  ['carrinho', 'Vendas e orçamentos', 'Venda em etapas com o cliente, desconto com a autorização do gerente, troca, devolução e garantia.'],
+  ['caixa', 'DATACON CAIXA', 'Recebe as vendas com PIX, cartão, dinheiro e financeira. Sangria, suprimento e fechamento com relatório em PDF.'],
+  ['cartao', 'Maquininha integrada', 'O caixa manda o valor direto para a maquininha (Mercado Pago Point) e o resultado volta sozinho.'],
+  ['pacote', 'Estoque do seu jeito', 'Por unidade, quilo, grade de tamanho e cor, lote e validade ou IMEI. Transferência entre lojas e inventário.'],
+  ['nota', 'Nota fiscal (NFC-e)', 'Emissão depois do pagamento, com a impressão do DANFE na hora.'],
+  ['alvo', 'Metas e comissões', 'Ranking da equipe, metas por loja e comissão calculada a cada venda paga.'],
+  ['predio', 'Várias lojas', 'Uma conta para a rede inteira, com relatório por loja e da empresa toda.'],
+  ['grafico', 'Financeiro e relatórios', 'Contas a pagar e a receber, recebimentos por forma de pagamento e relatórios para imprimir.'],
+  ['movel', 'No celular e no computador', 'Funciona no navegador e pode ser instalado como aplicativo, sem custo a mais.'],
+];
+const COMP = [['Saber o que vendeu hoje, por loja e por vendedor', 0, 1], ['Estoque atualizado sozinho a cada venda', 0, 1], ['Fechamento de caixa conferido em minutos', 0, 1], ['Nota fiscal emitida na hora do pagamento', 0, 1], ['Controle de quem deu desconto e quem cancelou', 0, 1], ['Comissão da equipe calculada sozinha', 0, 1], ['Funciona em várias lojas ao mesmo tempo', 0, 1]];
+const FAQ = [
+  ['O DATACON serve para o meu tipo de negócio?', 'Sim. No cadastro você escolhe o ramo: celulares e eletrônicos, roupas e calçados, restaurantes e lanchonetes, farmácias, acessórios e presentes ou comércio em geral. O sistema liga as telas e os campos certos para o seu ramo.'],
+  ['Preciso instalar alguma coisa?', 'Não. O DATACON funciona no navegador do computador, do tablet e do celular, e pode ser instalado como aplicativo. Só a maquininha integrada e a impressora usam os equipamentos da loja.'],
+  ['Funciona para restaurante com mesas e cozinha?', 'Sim. No ramo de restaurantes você tem mesas, comandas, a tela da cozinha que recebe os pedidos na hora e o delivery. Ao fechar a comanda, a conta vai para o caixa.'],
+  ['E para farmácia, com lote e validade?', 'Sim. Cada entrada de produto registra o lote e a validade, o sistema avisa o que está perto de vencer e pede os dados da receita para medicamento controlado.'],
+  ['Consigo usar em mais de uma loja?', 'Sim. Você cadastra as lojas da empresa e acompanha tudo junto ou separado. O limite de lojas depende do plano.'],
+  ['Emite nota fiscal?', 'Sim, NFC-e emitida depois do pagamento, com impressão na hora. É preciso ter o certificado digital e o cadastro na SEFAZ do seu estado.'],
+  ['Meus dados ficam seguros?', 'Cada empresa tem um ambiente isolado, com acesso por perfil, registro de todas as ações e cópia de segurança diária. Os dados pessoais dos clientes ficam criptografados.'],
+  ['Posso trocar de plano depois?', 'Sim. Você muda de plano quando a empresa crescer. No plano mensal não há fidelidade.'],
+  ['Como é o suporte?', 'Pelo chat dentro do sistema, com pessoas de verdade. Os planos maiores têm prioridade no atendimento.'],
+];
+const PADRAO = [
+  { nome: 'Essencial', valorMensal: 99.9, valorAnual: 999, descricao: 'Para quem tem uma loja e quer organizar vendas, caixa e estoque.', recursos: ['Vendas e orçamentos', 'DATACON CAIXA', 'Estoque do seu ramo', 'Suporte pelo chat'], limiteLojas: 1, limiteUsuarios: 5 },
+  { nome: 'Profissional', valorMensal: 199.9, valorAnual: 1999, descricao: 'Para empresas em crescimento, com nota fiscal, metas e maquininha integrada.', recursos: ['Tudo do Essencial', 'Nota fiscal (NFC-e)', 'Metas, comissões e ranking', 'Maquininha integrada'], limiteLojas: 3, limiteUsuarios: 20, destaque: true },
+  { nome: 'Rede', valorMensal: 349.9, valorAnual: 3499, descricao: 'Para redes que precisam de controle total e prioridade no suporte.', recursos: ['Tudo do Profissional', 'Lojas e usuários sem limite', 'Relatórios da rede', 'Suporte prioritário'], limiteLojas: null, limiteUsuarios: null },
+];
+const $ = (s) => document.querySelector(s);
 const brl = (v) => Number(v || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const val = (f) => f == null ? null : 'stringValue' in f ? f.stringValue : 'integerValue' in f ? Number(f.integerValue) : 'doubleValue' in f ? f.doubleValue : 'booleanValue' in f ? f.booleanValue : 'nullValue' in f ? null : 'arrayValue' in f ? (f.arrayValue.values || []).map(val) : 'mapValue' in f ? Object.fromEntries(Object.entries(f.mapValue.fields || {}).map(([k, x]) => [k, val(x)])) : null;
-let planos = PADRAO, periodo = 'm';
+let planos = PADRAO, periodo = 'm', ramo = new URLSearchParams(location.search).get('ramo') || '';
+const linkCad = (extra = {}) => { const u = new URL(CADASTRO); if (ramo) u.searchParams.set('ramo', ramo); for (const [k, v] of Object.entries(extra)) u.searchParams.set(k, v); return u.toString(); };
+
+// ícones das etiquetas e listas
+document.querySelectorAll('[data-ic]').forEach((e) => e.insertAdjacentHTML('afterbegin', IC[e.dataset.ic] || ''));
+document.querySelectorAll('[data-ic2]').forEach((e) => e.insertAdjacentHTML('afterbegin', IC[e.dataset.ic2] || ''));
+$('.hero .tag').insertAdjacentText('beforeend', 'Para lojas, restaurantes, farmácias e todo comércio');
+
+function tela(r) {
+  const h = [38, 62, 48, 80, 70, 95, 86];
+  $('#tela').innerHTML = `<div class="barra"><i></i><i></i><i></i><span>DATACON · ${esc(r.nome)}</span></div><div class="corpo"><div class="menu">${r.menu.map((m, i) => `<em class="${i ? '' : 'on'}">${esc(m)}</em>`).join('')}</div>
+    <div class="cont"><div class="kp">${r.kp.map(([a, b]) => `<div><small>${esc(a)}</small><b>${esc(b)}</b></div>`).join('')}</div><div class="bars">${h.map((x) => `<i style="height:${x}%"></i>`).join('')}</div>
+    ${r.lin.map(([a, b], i) => `<div class="lin"><span>${['VEN-000231', 'VEN-000232'][i]} · ${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div></div>`;
+}
+function escolher(id, rolar) {
+  ramo = id; const r = RAMOS.find((x) => x.id === id) || RAMOS[0];
+  document.querySelectorAll('#ramosHero button').forEach((b) => b.classList.toggle('on', b.dataset.r === r.id));
+  $('#heroTxt').textContent = `${r.txt} ${r.itens.slice(0, 2).join('. ')}. Vendas, caixa com maquininha, nota fiscal e suporte pelo chat no mesmo sistema.`;
+  tela(r); $('#ramoSel').value = r.id; ligarCad(); pinta();
+  if (rolar) document.getElementById('planos').scrollIntoView({ behavior: 'smooth' });
+}
+$('#ramosHero').innerHTML = RAMOS.map((r) => `<button data-r="${r.id}">${IC[r.ic]}${esc(r.nome)}</button>`).join('');
+document.querySelectorAll('#ramosHero button').forEach((b) => (b.onclick = () => escolher(b.dataset.r)));
+$('#faixa').innerHTML = RAMOS.map((r) => `<span>${IC[r.ic]}${esc(r.nome)}</span>`).join('');
+$('#ramosGrid').innerHTML = RAMOS.map((r) => `<div class="ramo"><span class="ic" style="background:${r.cor}">${IC[r.ic]}</span><h3>${esc(r.nome)}</h3><p>${esc(r.txt)}</p>
+  <ul>${r.itens.map((x) => `<li>${IC.ok}<span>${esc(x)}</span></li>`).join('')}</ul><a href="#planos" data-esc="${r.id}">Quero para o meu negócio ${IC.seta}</a></div>`).join('');
+document.querySelectorAll('[data-esc]').forEach((a) => (a.onclick = (e) => { e.preventDefault(); escolher(a.dataset.esc, true); }));
+$('#recGrid').innerHTML = RECURSOS.map(([i, t, d]) => `<div class="rec"><div class="ic">${IC[i]}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
+$('#compT').innerHTML = COMP.map(([t, a, b]) => `<tr><td>${esc(t)}</td><td class="${a ? 's' : 'n'}">${a ? IC.ok : IC.x}</td><td class="${b ? 's' : 'n'}">${b ? IC.ok : IC.x}</td></tr>`).join('');
+$('#faq').innerHTML = FAQ.map(([p, r], i) => `<details ${i ? '' : 'open'}><summary>${esc(p)}</summary><p>${esc(r)}</p></details>`).join('');
+$('#ramoSel').innerHTML = RAMOS.map((r) => `<option value="${r.id}">${esc(r.nome)}</option>`).join('');
+$('#ramoSel').onchange = (e) => escolher(e.target.value);
+
 function pinta() {
-  const anual = planos.some((p) => p.valorAnual > 0); document.getElementById('per').hidden = !anual;
+  const anual = planos.some((p) => p.valorAnual > 0); $('#per').hidden = !anual;
   const eco = Math.max(0, ...planos.filter((p) => p.valorAnual > 0).map((p) => Math.round((1 - p.valorAnual / (p.valorMensal * 12)) * 100)));
-  document.getElementById('ecoTxt').textContent = eco > 0 ? `até ${eco}% off` : '';
-  document.getElementById('precos').innerHTML = planos.slice(0, 3).map((p) => {
+  $('#ecoTxt').textContent = eco > 0 ? `até ${eco}% off` : '';
+  $('#precos').innerHTML = planos.slice(0, 3).map((p) => {
     const a = periodo === 'a' && p.valorAnual > 0, v = a ? p.valorAnual / 12 : p.valorMensal, [r, c] = brl(v).replace('R$', '').trim().split(',');
-    const rec = [...(p.recursos || []), p.limiteLojas ? `Até ${p.limiteLojas} loja${p.limiteLojas > 1 ? 's' : ''}` : 'Lojas sem limite', p.limiteUsuarios ? `Até ${p.limiteUsuarios} usuários` : 'Usuários sem limite'];
+    const rec = [...(p.recursos || []).map((x) => x === 'Estoque com IMEI' ? 'Estoque do seu ramo' : x), p.limiteLojas ? `Até ${p.limiteLojas} loja${p.limiteLojas > 1 ? 's' : ''}` : 'Lojas sem limite', p.limiteUsuarios ? `Até ${p.limiteUsuarios} usuários` : 'Usuários sem limite'];
     return `<div class="plano${p.destaque ? ' dest' : ''}">${p.destaque || p.selo ? `<span class="selo">${esc(p.selo || 'Mais escolhido')}</span>` : ''}<h3>${esc(p.nome)}</h3><div class="d">${esc(p.descricao || '')}</div>
       <div class="val"><sup>R$</sup>${r}<small>,${c}/mês</small></div><div class="eco">${a ? `${brl(p.valorAnual)} por ano · economia de ${brl(p.valorMensal * 12 - p.valorAnual)}` : p.valorAnual > 0 ? `ou ${brl(p.valorAnual)} no plano anual` : ''}</div>
-      <ul>${rec.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><a class="btn ${p.destaque ? 'pri' : 'sec'}" href="${esc(CADASTRO)}?plano=${encodeURIComponent(p.nome)}">Quero o ${esc(p.nome)}</a></div>`;
+      <ul>${rec.map((x) => `<li>${IC.ok}<span>${esc(x)}</span></li>`).join('')}</ul><a class="btn ${p.destaque ? 'pri' : 'sec'}" href="${esc(linkCad({ plano: p.nome }))}">Quero o ${esc(p.nome)}</a></div>`;
   }).join('');
 }
 document.querySelectorAll('#per button').forEach((b) => (b.onclick = () => { periodo = b.dataset.p; document.querySelectorAll('#per button').forEach((x) => x.classList.toggle('on', x === b)); pinta(); }));
-document.getElementById('ano').textContent = new Date().getFullYear();
-const ligarCad = () => ['ctaCad', 'ctaCad2'].forEach((i) => (document.getElementById(i).href = CADASTRO));
-ligarCad(); pinta();
+$('#ano').textContent = new Date().getFullYear();
+function ligarCad() { ['ctaCad', 'ctaCad2'].forEach((i) => (document.getElementById(i).href = linkCad())); }
+escolher(RAMOS.some((r) => r.id === ramo) ? ramo : 'CELULARES'); if (!new URLSearchParams(location.search).get('ramo')) { ramo = ''; ligarCad(); pinta(); }
+document.querySelectorAll('#ramosHero button').forEach((b) => b.addEventListener('click', () => { ramo = b.dataset.r; ligarCad(); pinta(); }));
+$('#ramoSel').addEventListener('change', (e) => { ramo = e.target.value; ligarCad(); pinta(); });
 fetch(`https://firestore.googleapis.com/v1/projects/${PROJETO}/databases/(default)/documents/statusSistema/planosSite`).then((r) => (r.ok ? r.json() : null)).then((j) => {
   if (!j?.fields) return; const d = Object.fromEntries(Object.entries(j.fields).map(([k, x]) => [k, val(x)]));
   if (d.cadastro) { CADASTRO = d.cadastro; ligarCad(); }
-  if (Array.isArray(d.itens) && d.itens.length) { planos = d.itens; pinta(); }
+  if (Array.isArray(d.itens) && d.itens.length) { planos = d.itens; }
+  pinta();
 }).catch(() => null);
 </script>
 </body>
