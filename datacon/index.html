@@ -74,6 +74,8 @@ section{padding:76px 0}.sec-t{text-align:center;max-width:740px;margin:0 auto 42
 .eco{color:var(--ok);font-weight:700;font-size:13.5px;min-height:20px}
 .plano ul{list-style:none;padding:0;margin:8px 0 18px;display:flex;flex-direction:column;gap:10px;flex:1}.plano li{display:flex;gap:10px;font-size:15px}.plano li svg{width:20px;height:20px;color:var(--ok);flex:none;margin-top:2px}
 .plano .btn{width:100%}
+.fid{max-width:760px;margin:16px auto 0;text-align:center;color:var(--mut);font-size:13.5px}.fid a{color:var(--az2);font-weight:700}
+.reass{margin:14px 0 0;color:var(--mut);font-size:14px}.reass b{color:var(--ink)}
 .garantias{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:32px;color:var(--mut);font-size:14px}.garantias span{display:inline-flex;gap:8px;align-items:center}.garantias svg{width:18px;height:18px;color:var(--ok)}
 .ramo-plano{display:flex;justify-content:center;gap:10px;align-items:center;margin:-10px 0 26px;color:var(--mut);font-size:14.5px;flex-wrap:wrap}.ramo-plano select{font:600 14.5px Inter;border:1.5px solid var(--lin);border-radius:10px;padding:8px 12px;background:#fff;color:var(--ink)}
 /* faq */
@@ -96,7 +98,8 @@ footer{padding:34px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var
     <h1>O sistema de gestão que <b>se adapta ao seu negócio</b>.</h1>
     <p class="l" id="heroTxt">Vendas, caixa com maquininha, estoque, nota fiscal, metas da equipe e suporte pelo chat. Você escolhe o seu ramo e o DATACON já vem configurado do jeito da sua loja.</p>
     <div class="ramos-h" id="ramosHero"></div>
-    <div class="acoes"><a class="btn pri" href="#planos">Escolher o meu plano</a><a class="btn sec" id="ctaCad" href="#">Cadastrar a minha empresa</a></div>
+    <div class="acoes"><a class="btn pri" href="#planos">Escolher o meu plano</a><a class="btn sec" id="ctaCad" href="#">Testar grátis por 7 dias</a></div>
+    <p class="reass"><b>7 dias grátis</b> · sem taxa de instalação · contrato de 12 meses</p>
     <div class="provas"><div><span data-ic="loja"></span><span><b>Várias lojas</b>em uma conta</span></div><div><span data-ic="escudo"></span><span><b>Dados protegidos</b>LGPD e auditoria</span></div><div><span data-ic="chat"></span><span><b>Suporte humano</b>pelo chat</span></div></div>
   </div>
   <div class="tela" id="tela"></div>
@@ -137,11 +140,12 @@ footer{padding:34px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var
 </div></section>
 
 <section id="planos"><div class="w">
-  <div class="sec-t"><span class="tag" data-ic="estrela">Planos</span><h2>Escolha o plano da sua empresa</h2><p>Sem taxa de instalação. Mude de plano quando o negócio crescer.</p></div>
+  <div class="sec-t"><span class="tag" data-ic="estrela">Planos</span><h2>Escolha o plano da sua empresa</h2><p>7 dias grátis para testar e sem taxa de instalação. O contrato é de 12 meses, e você muda de plano quando o negócio crescer.</p></div>
   <div class="ramo-plano">Meu ramo: <select id="ramoSel"></select></div>
   <div class="periodo" id="per" hidden><div><button class="on" data-p="m">Mensal</button><button data-p="a">Anual<em id="ecoTxt"></em></button></div></div>
   <div class="precos" id="precos"></div>
-  <div class="garantias"><span data-ic2="ok">7 dias grátis para testar</span><span data-ic2="ok">Suporte pelo chat incluído</span><span data-ic2="ok">Dados protegidos (LGPD)</span><span data-ic2="ok">Atualizações sem custo</span></div>
+  <div class="garantias"><span data-ic2="ok">7 dias grátis para testar</span><span data-ic2="ok">Contrato de 12 meses</span><span data-ic2="ok">Suporte pelo chat incluído</span><span data-ic2="ok">Dados protegidos (LGPD)</span><span data-ic2="ok">Atualizações sem custo</span></div>
+  <p class="fid">O contrato tem fidelidade de 12 meses, no plano mensal e no anual. Cancelar antes do fim gera multa das mensalidades que faltam. Nos 7 dias de teste, você desiste sem custo. <a href="contrato.html">Ler o contrato</a></p>
 </div></section>
 
 <section id="duvidas" class="cinza"><div class="w">
@@ -149,7 +153,7 @@ footer{padding:34px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var
   <div class="faq" id="faq"></div>
 </div></section>
 
-<section><div class="w"><div class="cta"><h2>Pronto para organizar a sua empresa?</h2><p>Cadastre a sua empresa agora. A nossa equipe aprova e você começa a usar no mesmo dia.</p><div class="acoes" style="justify-content:center"><a class="btn br" id="ctaCad2" href="#">Cadastrar a minha empresa</a><a class="btn vz" href="#planos">Ver planos</a></div></div></div></section>
+<section><div class="w"><div class="cta"><h2>Pronto para organizar a sua empresa?</h2><p>Cadastre a sua empresa agora e teste grátis por 7 dias. A nossa equipe aprova e você começa a usar no mesmo dia.</p><div class="acoes" style="justify-content:center"><a class="btn br" id="ctaCad2" href="#">Cadastrar a minha empresa</a><a class="btn vz" href="#planos">Ver planos</a></div></div></div></section>
 
 <footer><div class="w"><span>© <span id="ano"></span> DATACON · Sistema de gestão para o seu negócio</span><nav><a href="#ramos">Ramos</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a><a href="contrato.html">Contrato</a><a href="https://nexumrh.github.io/administrador/">Entrar no sistema</a></nav></div></footer>
 
@@ -223,7 +227,11 @@ const FAQ = [
   ['Consigo usar em mais de uma loja?', 'Sim. Você cadastra as lojas da empresa e acompanha tudo junto ou separado. O limite de lojas depende do plano.'],
   ['Emite nota fiscal?', 'Sim, NFC-e emitida depois do pagamento, com impressão na hora. É preciso ter o certificado digital e o cadastro na SEFAZ do seu estado.'],
   ['Meus dados ficam seguros?', 'Cada empresa tem um ambiente isolado, com acesso por perfil, registro de todas as ações e cópia de segurança diária. Os dados pessoais dos clientes ficam criptografados.'],
-  ['Posso trocar de plano depois?', 'Sim. Você muda de plano quando a empresa crescer. No plano mensal não há fidelidade.'],
+  ['Posso trocar de plano depois?', 'Sim. Você pode mudar de plano a qualquer momento. Para um plano maior, o novo preço vale a partir da próxima cobrança.'],
+  ['Tem teste grátis?', 'Sim. Os primeiros 7 dias são de teste, sem custo. Se você desistir nesse período, não paga nada.'],
+  ['Tem fidelidade? Posso cancelar quando quiser?', 'O contrato tem fidelidade de 12 meses, no plano mensal e no anual, contados do primeiro pagamento. Cancelar antes do fim gera multa igual à soma das mensalidades que faltam até completar os 12 meses. Depois dos 12 meses, você pode cancelar quando quiser, sem multa.'],
+  ['E se eu me arrepender depois de pagar?', 'Na contratação pela internet, você pode desistir em até 7 dias do primeiro pagamento e recebe o valor de volta, sem multa.'],
+  ['Como faço para cancelar?', 'Pelo NEXUM PAY (Perfil > Cancelar contrato), pelo botão Cancelar contrato do sistema ou pelo suporte. Antes de confirmar, o NEXUM PAY mostra o valor da multa, se houver. O termo de cancelamento chega no seu e-mail.'],
   ['Como é o suporte?', 'Pelo chat dentro do sistema, com pessoas de verdade. Os planos maiores têm prioridade no atendimento.'],
 ];
 const PADRAO = [
